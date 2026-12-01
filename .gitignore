@@ -1,0 +1,10 @@
+# Alleen deze bestanden gaan online
+/*
+!/.gitignore
+!/index.html
+!/style.css
+!/robots.txt
+!/sitemap.xml
+!/img/
+!/video/
+!/downloads/
