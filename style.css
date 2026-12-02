@@ -117,7 +117,8 @@ h3 { font-size: 1.3rem; }
 @media (max-width: 640px) { .tab.breed { grid-column: auto; } }
 .blok { padding: 32px; }
 .blok .app-icoon { margin-bottom: 16px; }
-.voordat { margin-bottom: 48px; }
+#stappen { padding-top: 0; }
+.voordat { margin-bottom: clamp(2.5rem, 6vw, 4.5rem); }
 .voordat p:not(.wenk) { margin: 0 0 .7em; font-size: 1.08rem; line-height: 1.6; }
 .voordat p:last-child { margin-bottom: 0; }
 
