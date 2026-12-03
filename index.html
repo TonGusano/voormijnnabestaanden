@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 
@@ -29,7 +29,19 @@
     <button class="menu-knop" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu" aria-label="Hoofdmenu">
       <a href="#wat">Wat is het?</a>
-      <a href="#stappen">Zo werkt het</a>
+      <div class="menu-stappen">
+        <button class="stappen-knop" type="button" aria-expanded="false" aria-controls="stappen-lijst">Stappen <span aria-hidden="true">▾</span></button>
+        <div id="stappen-lijst" class="stappen-lijst">
+          <a href="#stap-1"><span>1</span> Start</a>
+          <a href="#stap-2"><span>2</span> Contacten verzamelen</a>
+          <a href="#stap-3"><span>3</span> Contacten invoeren</a>
+          <a href="#stap-4"><span>4</span> Wachtwoorden</a>
+          <a href="#stap-5"><span>5</span> To-do-lijst</a>
+          <a href="#stap-6"><span>6</span> Digitaal &amp; huis</a>
+          <a href="#stap-7"><span>7</span> Geld &amp; verzekeringen</a>
+          <a href="#stap-8"><span>8</span> Abonnementen</a>
+        </div>
+      </div>
       <a href="#video">Video</a>
       <a href="#veilig">Veilig</a>
       <a href="#vragen">Vragen</a>
@@ -110,7 +122,7 @@
         <div class="glas tab"><h3>To-do-lijst</h3><p>Dingen die je zelf nog wilt regelen, met wanneer en een opmerking.</p></div>
         <div class="glas tab breed"><h3>Gebruikersnamen en wachtwoorden</h3><p>Je complete tabel met inloggegevens, doorzoekbaar en eenvoudig aan te passen.</p><a class="tab-link" href="wachtwoorden.html">Lees hoe je dit het makkelijkst doet →</a></div>
       </div>
-      <div class="beelden enkel"><img src="img/image8.png" alt="De tabbladen en knoppen bovenaan de tool" loading="lazy"></div>
+      <div class="beelden enkel"><img src="img/image8.png" width="1966" height="584" alt="De tabbladen en knoppen bovenaan de tool" loading="lazy"></div>
     </div>
   </section>
 
@@ -127,7 +139,7 @@
       <h2>In drie stappen op weg en we beginnen met de contacten</h2>
       <p class="sub-lead">Je hoeft niet alles in één keer in te vullen. Begin met deze drie stappen; de rest vul je later rustig aan.</p>
 
-      <div class="stap glas">
+      <div class="stap glas" id="stap-1">
         <div class="stap-kop"><span class="app-icoon klein koraal"><svg viewBox="0 0 64 64"><circle cx="22" cy="32" r="10"/><circle class="vul" cx="22" cy="32" r="3"/><path d="M32 32h24M48 32v8M54 32v6"/></svg></span><div><p class="wenk">STAP 1</p><h3>Start</h3></div></div>
         <div class="stap-in">
           <ol class="regels">
@@ -138,12 +150,12 @@
             <li><span>Vul in waar je nabestaanden het wachtwoord kunnen vinden</span></li>
             <li><span>Klik op <b>Nieuw beginnen</b></span></li>
           </ol>
-          <div class="beelden"><img src="img/image1.png" alt="Het welkomstscherm" loading="lazy"><img src="img/image2.png" alt="Een wachtwoord kiezen" loading="lazy"></div>
+          <div class="beelden"><img src="img/image1.png" width="447" height="703" alt="Het welkomstscherm" loading="lazy"><img src="img/image2.png" width="512" height="703" alt="Een wachtwoord kiezen" loading="lazy"></div>
         </div>
         <p class="noot geel">Geef het wachtwoord aan je nabestaanden. Zonder wachtwoord kan niemand het bestand meer openen.</p>
       </div>
 
-      <div class="stap glas">
+      <div class="stap glas" id="stap-2">
         <div class="stap-kop"><span class="app-icoon klein mint"><svg viewBox="0 0 64 64"><circle cx="24" cy="24" r="8"/><path d="M10 50c1.5-9 7-13 14-13s12.5 4 14 13"/><circle cx="44" cy="22" r="6"/><path d="M42 35c6 0 10.5 3 12 11"/></svg></span><div><p class="wenk">STAP 2</p><h3>Contacten verzamelen</h3></div></div>
         <div class="stap-in">
           <div>
@@ -155,11 +167,11 @@
             </div>
             <p class="klein-tekst">Lukt het niet? Ik help je graag, of vraag iemand in je omgeving.</p>
           </div>
-          <div class="beelden"><img src="img/image3.png" alt="Contacten op iCloud.com" loading="lazy"></div>
+          <div class="beelden"><img src="img/image3.png" width="712" height="672" alt="Contacten op iCloud.com" loading="lazy"></div>
         </div>
       </div>
 
-      <div class="stap glas">
+      <div class="stap glas" id="stap-3">
         <div class="stap-kop"><span class="app-icoon klein paars"><svg viewBox="0 0 64 64"><path d="M32 8v28M22 26l10 10 10-10"/><path d="M8 38v12a4 4 0 0 0 4 4h40a4 4 0 0 0 4-4V38"/></svg></span><div><p class="wenk">STAP 3</p><h3>Contacten invoeren</h3></div></div>
         <div class="stap-in">
           <ol class="regels">
@@ -169,11 +181,11 @@
             <li><span>Kies je bestand: alle contacten staan erin</span></li>
             <li><span>Elk contact krijgt een eigen blokje met ruimte voor een opmerking</span></li>
           </ol>
-          <div class="beelden"><img src="img/image6.png" alt="Contacten, elk in een eigen blokje" loading="lazy"></div>
+          <div class="beelden"><img src="img/image6.png" width="1782" height="1300" alt="Contacten, elk in een eigen blokje" loading="lazy"></div>
         </div>
       </div>
 
-      <p class="stap-los">Stap 4</p>
+      <p class="stap-los" id="stap-4">Stap 4</p>
       <div class="glas blok stap4">
         <span class="app-icoon klein blauw"><svg viewBox="0 0 64 64"><rect x="12" y="28" width="40" height="28" rx="5"/><path d="M20 28v-8a12 12 0 0 1 24 0v8"/><circle class="vul" cx="32" cy="42" r="4"/></svg></span>
         <div>
@@ -206,7 +218,7 @@
         </video>
       </div>
 
-      <p class="stap-los">Stap 5</p>
+      <p class="stap-los" id="stap-5">Stap 5</p>
       <div class="glas blok stap5">
         <h3>Hoe gebruik je de ‘to-do’ optie?</h3>
         <p>Hier kun je zaken invullen die een van de nabestaanden zeker moet weten. Waar je iets kunt vinden, hoe je iets moet instellen, verzin het maar. Hieronder staat een voorbeeld van iets wat belangrijk kan zijn.</p>
@@ -217,7 +229,7 @@
         </div>
       </div>
 
-      <p class="stap-los">Stap 6</p>
+      <p class="stap-los" id="stap-6">Stap 6</p>
       <div class="glas blok stap5">
         <h3>Hoe gebruik je de ‘Digitaal &amp; huis’ optie?</h3>
         <p>Hier kun je bijvoorbeeld informatie kwijt over internetaccounts die je hebt en waarvoor een gebruikersnaam en wachtwoord nodig is. Waarschijnlijk heb je die ook bij Gebruikersnamen en wachtwoorden staan, maar hier kun je nog extra informatie toevoegen.</p>
@@ -227,7 +239,7 @@
         </div>
       </div>
 
-      <p class="stap-los">Stap 7</p>
+      <p class="stap-los" id="stap-7">Stap 7</p>
       <div class="glas blok stap5">
         <h3>Hoe gebruik je de ‘Geld &amp; verzekeringen’ optie?</h3>
         <p>Hier zet je alles over je geldzaken bij elkaar: je bankrekeningen, spaarrekeningen, hypotheek, pensioen, verzekeringen, leningen en belastingen. Per onderdeel maak je een blokje. Je kiest wat voor soort het is, bij welk bedrijf, en je vult het rekening- of polisnummer en het telefoonnummer of de website in.</p>
@@ -237,7 +249,7 @@
         </div>
       </div>
 
-      <p class="stap-los">Stap 8</p>
+      <p class="stap-los" id="stap-8">Stap 8</p>
       <div class="glas blok stap5">
         <h3>Hoe gebruik je de ‘Abonnementen’ optie?</h3>
         <p>Hier zet je alle vaste betalingen die na je overlijden opgezegd of overgezet moeten worden: telefoon, internet en tv, energie, kranten en tijdschriften, streamingdiensten, lidmaatschappen en goede doelen. Per abonnement maak je een blokje met het soort abonnement, het bedrijf, je klantnummer en de kosten.</p>
@@ -368,6 +380,16 @@
   var knop = document.querySelector('.menu-knop'), menu = document.getElementById('menu');
   knop.addEventListener('click', function () {
     var open = menu.classList.toggle('open'); knop.setAttribute('aria-expanded', open);
+  });
+
+  // Stappen-uitklapmenu
+  var sk = document.querySelector('.stappen-knop'), sl = document.getElementById('stappen-lijst');
+  sk.addEventListener('click', function (e) {
+    e.stopPropagation(); var open = sl.classList.toggle('open'); sk.setAttribute('aria-expanded', open);
+  });
+  document.addEventListener('click', function () { sl.classList.remove('open'); sk.setAttribute('aria-expanded', false); });
+  document.querySelectorAll('#menu a').forEach(function (a) {
+    a.addEventListener('click', function () { menu.classList.remove('open'); knop.setAttribute('aria-expanded', false); sl.classList.remove('open'); });
   });
   menu.addEventListener('click', function (e) { if (e.target.tagName === 'A') { menu.classList.remove('open'); knop.setAttribute('aria-expanded', false); } });
 

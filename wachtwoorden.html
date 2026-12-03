@@ -16,7 +16,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=16">
+<link rel="stylesheet" href="style.css?v=17">
 </head>
 <body>
 
@@ -29,7 +29,19 @@
     <button class="menu-knop" aria-expanded="false" aria-controls="menu">Menu</button>
     <nav id="menu" class="menu" aria-label="Hoofdmenu">
       <a href="index.html#wat">Wat is het?</a>
-      <a href="index.html#stappen">Zo werkt het</a>
+      <div class="menu-stappen">
+        <button class="stappen-knop" type="button" aria-expanded="false" aria-controls="stappen-lijst">Stappen <span aria-hidden="true">▾</span></button>
+        <div id="stappen-lijst" class="stappen-lijst">
+          <a href="index.html#stap-1"><span>1</span> Start</a>
+          <a href="index.html#stap-2"><span>2</span> Contacten verzamelen</a>
+          <a href="index.html#stap-3"><span>3</span> Contacten invoeren</a>
+          <a href="index.html#stap-4"><span>4</span> Wachtwoorden</a>
+          <a href="index.html#stap-5"><span>5</span> To-do-lijst</a>
+          <a href="index.html#stap-6"><span>6</span> Digitaal &amp; huis</a>
+          <a href="index.html#stap-7"><span>7</span> Geld &amp; verzekeringen</a>
+          <a href="index.html#stap-8"><span>8</span> Abonnementen</a>
+        </div>
+      </div>
       <a href="index.html#video">Video</a>
       <a href="index.html#veilig">Veilig</a>
       <a href="index.html#vragen">Vragen</a>
@@ -91,7 +103,7 @@
             <li><span>Klik in de tool op <b>Tabel plakken</b>, plak de tabel in het vak (<b>Cmd + V</b> of <b>Ctrl + V</b>) en klik op <b>Toevoegen</b></span></li>
             <li><span>Of lees het bestand in één keer in met <b>Tabel inlezen uit bestand</b></span></li>
           </ol>
-          <div class="beelden kolom"><img src="img/image8.png" alt="Het tabblad Gebruikersnamen en wachtwoorden in de tool" loading="lazy"><img src="img/image9.png" alt="De knoppen Tabel inlezen uit bestand en Tabel plakken" loading="lazy"></div>
+          <div class="beelden kolom"><img src="img/image8.png" width="1966" height="584" alt="Het tabblad Gebruikersnamen en wachtwoorden in de tool" loading="lazy"><img src="img/image9.png" width="1022" height="502" alt="De knoppen Tabel inlezen uit bestand en Tabel plakken" loading="lazy"></div>
         </div>
         <p class="noot licht">Heb je het anders gedaan? Ook prima, als je alles maar in een tabel hebt staan.</p>
       </div>
@@ -138,6 +150,16 @@
   var knop = document.querySelector('.menu-knop'), menu = document.getElementById('menu');
   knop.addEventListener('click', function () {
     var open = menu.classList.toggle('open'); knop.setAttribute('aria-expanded', open);
+  });
+
+  // Stappen-uitklapmenu
+  var sk = document.querySelector('.stappen-knop'), sl = document.getElementById('stappen-lijst');
+  sk.addEventListener('click', function (e) {
+    e.stopPropagation(); var open = sl.classList.toggle('open'); sk.setAttribute('aria-expanded', open);
+  });
+  document.addEventListener('click', function () { sl.classList.remove('open'); sk.setAttribute('aria-expanded', false); });
+  document.querySelectorAll('#menu a').forEach(function (a) {
+    a.addEventListener('click', function () { menu.classList.remove('open'); knop.setAttribute('aria-expanded', false); sl.classList.remove('open'); });
   });
 
   // Rustig infaden bij scrollen

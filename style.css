@@ -259,3 +259,22 @@ details p { margin: 0; padding: 0 22px 20px; color: rgba(255,255,255,.9); }
   .stap5 .tip { padding: 14px 10px; }
   .stap5 .tip .regels li { padding: 12px 12px; gap: 10px; }
 }
+
+/* Stappen-uitklapmenu in de kop */
+[id^="stap-"] { scroll-margin-top: 90px; }
+.menu-stappen { position: relative; }
+.stappen-knop { background: none; border: 0; color: inherit; font: inherit; font-weight: 600; opacity: .9; cursor: pointer; padding: 0; }
+.stappen-knop:hover { opacity: 1; }
+.stappen-lijst { display: none; position: absolute; top: calc(100% + 14px); left: -16px; min-width: 260px; padding: 8px;
+  background: rgba(30,74,110,.97); border: 1px solid rgba(255,255,255,.18); border-radius: 16px; box-shadow: 0 18px 40px rgba(0,0,0,.3); }
+.stappen-lijst.open { display: block; }
+@media (min-width: 1061px) { .menu-stappen:hover .stappen-lijst { display: block; } .menu-stappen:hover::after { content: ""; position: absolute; left: 0; right: 0; top: 100%; height: 16px; } }
+.menu .stappen-lijst a { display: flex; align-items: center; gap: 10px; padding: 9px 12px; border-radius: 10px; opacity: 1; }
+.menu .stappen-lijst a:hover { background: rgba(255,255,255,.12); text-decoration: none; }
+.stappen-lijst a span { flex: none; width: 26px; height: 26px; border-radius: 50%; background: rgba(255,255,255,.92); color: var(--blauw-diep);
+  display: flex; align-items: center; justify-content: center; font-size: .85rem; font-weight: 800; }
+@media (max-width: 1060px) {
+  .stappen-knop { width: 100%; text-align: left; padding: .8rem 0; border-bottom: 1px solid rgba(255,255,255,.12); }
+  .stappen-lijst { position: static; min-width: 0; padding: 4px 0 8px 8px; background: none; border: 0; box-shadow: none; }
+  .menu .stappen-lijst a:not(.knop) { padding: .55rem 0; border-bottom: 0; }
+}
