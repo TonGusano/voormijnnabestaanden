@@ -91,14 +91,16 @@ h3 { font-size: 1.3rem; }
   white-space: nowrap; animation: zweef 6s ease-in-out infinite; }
 .zweef-1 { left: -10px; top: 18%; }
 .zweef-2 { right: -10px; bottom: 14%; animation-delay: -3s; }
+.zweef-3 { left: 0; bottom: -4%; animation-delay: -1.5s; }
 .vink-rond { display: inline-flex; width: 28px; height: 28px; border-radius: 50%; background: var(--groen); align-items: center; justify-content: center; font-size: .9rem; }
 @keyframes zweef { 50% { transform: translateY(-10px); } }
 @media (max-width: 860px) {
   .held-in { grid-template-columns: 1fr; }
-  .held-beeld { min-height: 340px; order: -1; }
+  .held-beeld { min-height: 340px; order: -1; margin-bottom: 1.6rem; }
   .cirkel { width: min(300px, 72vw); }
   .zweef { font-size: .85rem; padding: 9px 13px; }
   .zweef-1 { left: 0; top: 6%; } .zweef-2 { right: 0; bottom: 4%; }
+  .zweef-3 { left: 0; bottom: -8%; }
 }
 
 /* Secties en rasters */
