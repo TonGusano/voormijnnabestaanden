@@ -240,3 +240,13 @@ details p { margin: 0; padding: 0 22px 20px; color: rgba(255,255,255,.9); }
 .vraag-na { margin: 12px 0 0; font-weight: 600; color: rgba(255,255,255,.92); }
 .suggestie { max-width: 44em; margin: 28px auto 0; text-align: center; font-size: 1.05rem; color: rgba(255,255,255,.9); }
 .suggestie a { font-weight: 700; white-space: nowrap; text-underline-offset: 4px; }
+
+/* Stap 5: to-do-voorbeeld */
+.stap5 h3 { margin: 0 0 12px; }
+.stap5 p { margin: 0 0 14px; font-size: 1.1rem; }
+.stap5-vraag { font-weight: 600; }
+.stap5-beelden { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 22px; align-items: start; }
+.stap5-beelden figure { margin: 0; }
+.stap5-beelden img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 14px 36px rgba(10,40,70,.28); background: #fff; }
+.stap5-beelden figcaption { margin-top: 10px; font-size: .95rem; font-weight: 600; color: rgba(255,255,255,.85); text-align: center; }
+@media (max-width: 760px) { .stap5-beelden { grid-template-columns: 1fr; } }
