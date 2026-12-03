@@ -250,3 +250,4 @@ details p { margin: 0; padding: 0 22px 20px; color: rgba(255,255,255,.9); }
 .stap5-beelden img { display: block; width: 100%; height: auto; border-radius: 16px; box-shadow: 0 14px 36px rgba(10,40,70,.28); background: #fff; }
 .stap5-beelden figcaption { margin-top: 10px; font-size: .95rem; font-weight: 600; color: rgba(255,255,255,.85); text-align: center; }
 @media (max-width: 760px) { .stap5-beelden { grid-template-columns: 1fr; } }
+.stap5-beelden.enkel { grid-template-columns: 1fr; max-width: 760px; margin-inline: auto; }
