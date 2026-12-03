@@ -251,3 +251,11 @@ details p { margin: 0; padding: 0 22px 20px; color: rgba(255,255,255,.9); }
 .stap5-beelden figcaption { margin-top: 10px; font-size: .95rem; font-weight: 600; color: rgba(255,255,255,.85); text-align: center; }
 @media (max-width: 760px) { .stap5-beelden { grid-template-columns: 1fr; } }
 .stap5-beelden.enkel { grid-template-columns: 1fr; max-width: 760px; margin-inline: auto; }
+.stap5 .tip { margin-top: 18px; padding: 18px 22px; border-radius: 16px; background: rgba(255,255,255,.1); border: 1px solid rgba(255,255,255,.18); }
+.stap5 .tip .regels { margin: 6px 0 0; }
+.stap5 .tip .noot { margin: 12px 0 0; font-size: 1rem; }
+@media (max-width: 640px) {
+  .stap5.blok { padding: 22px 16px; }
+  .stap5 .tip { padding: 14px 10px; }
+  .stap5 .tip .regels li { padding: 12px 12px; gap: 10px; }
+}
