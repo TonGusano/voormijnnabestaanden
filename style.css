@@ -278,3 +278,13 @@ details p { margin: 0; padding: 0 22px 20px; color: rgba(255,255,255,.9); }
   .stappen-lijst { position: static; min-width: 0; padding: 4px 0 8px 8px; background: none; border: 0; box-shadow: none; }
   .menu .stappen-lijst a:not(.knop) { padding: .55rem 0; border-bottom: 0; }
 }
+
+/* Waarin deze tool anders is */
+.anders-intro { max-width: 760px; font-size: 1.1rem; margin: 0 0 24px; }
+.vergelijk h3 { margin: 0 0 12px; }
+.vink { list-style: none; margin: 0; padding: 0; }
+.vink li { position: relative; padding: 8px 0 8px 34px; border-top: 1px solid rgba(255,255,255,.12); }
+.vink li:first-child { border-top: 0; }
+.vink li::before { position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; font-weight: 700; }
+.vink.ja li::before { content: "✓"; background: #fff; color: #2C6491; }
+.vink.nee li::before { content: "✕"; background: rgba(255,255,255,.18); color: #fff; }
