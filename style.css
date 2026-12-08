@@ -288,3 +288,6 @@ details p { margin: 0; padding: 0 22px 20px; color: rgba(255,255,255,.9); }
 .vink li::before { position: absolute; left: 0; top: 7px; width: 24px; height: 24px; border-radius: 50%; display: grid; place-items: center; font-size: .8rem; font-weight: 700; }
 .vink.ja li::before { content: "✓"; background: #fff; color: #2C6491; }
 .vink.nee li::before { content: "✕"; background: rgba(255,255,255,.18); color: #fff; }
+
+/* Promovideo */
+.promo-video { max-width: 900px; margin-inline: auto; }
