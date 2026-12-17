@@ -1,6 +1,7 @@
 # Alleen deze bestanden gaan online
 /*
 !/.gitignore
+!/.htaccess
 !/index.html
 !/wachtwoorden.html
 !/style.css

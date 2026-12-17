@@ -1,0 +1,8 @@
+# Alleen het gewone adres gebruiken (zonder www. en zonder index.html)
+RewriteEngine On
+
+RewriteCond %{HTTP_HOST} ^www\.voormijnnabestaanden\.nl$ [NC]
+RewriteRule ^(.*)$ https://voormijnnabestaanden.nl/$1 [R=301,L]
+
+RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+RewriteRule ^index\.html$ https://voormijnnabestaanden.nl/ [R=301,L]
